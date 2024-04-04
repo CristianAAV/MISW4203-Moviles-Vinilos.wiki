@@ -24,9 +24,11 @@
 
 ## Mecánica o Metodología de Trabajo: 
 
-* Reuniones: Se llevará a cabo una reunión inicial de planeación los lunes a las 9:00 pm, entre martes y viernes se lleva a cabo otra reunión de seguimiento y por último llevaremos a cabo una breve reunión antes de cada entrega. Todas estas reuniones se realizarían de manera virtual. 
+* Reuniones: 
+  - Se llevará a cabo una reunión inicial de planeación los lunes a las 9:00 pm, entre martes y viernes se lleva a cabo otra reunión de seguimiento y por último llevaremos a cabo una breve reunión antes de cada entrega. Todas estas reuniones se realizarían de manera virtual. 
 
-* Forma de Gestión: Utilización del tablero Kanban en la wiki del repositorio del proyecto. 
+* Forma de Gestión: 
+  - Utilización del tablero Kanban en la wiki del repositorio del proyecto. 
 
 * Usar Git Flow: 
 
