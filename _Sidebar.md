@@ -1,4 +1,4 @@
-# [Moviles](https://github.com/CristianAAV/MISW4203-Moviles/wiki)
+# [Moviles - Vinilos](https://github.com/CristianAAV/MISW4203-Moviles/wiki)
 * [1. Inception]()
 * [2. Sprint 1]()
 * [3. Sprint 2]()
