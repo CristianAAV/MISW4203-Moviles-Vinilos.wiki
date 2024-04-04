@@ -1,6 +1,6 @@
 # Moviles - Vinilos
 ## Integrantes:
-|-|-|
+
 | Nombres | Correo |
 |-|-|
 | Juan Camilo Vallejos Guerrero  | j.vallejosg@uniandes.edu.co |
