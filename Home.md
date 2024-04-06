@@ -49,6 +49,8 @@
   - Definir fechas límite realistas para cada tarea y comunicarlas claramente a todos los involucrados. 
 
 
-## [Backlog](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Backlog)
+## [Backlog](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Home)
 
-
+|HU###| Nombre| Descripción |
+|-|-|-|
+| | | |
