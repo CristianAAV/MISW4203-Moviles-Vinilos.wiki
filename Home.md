@@ -1,4 +1,4 @@
-# Moviles - Vinilos
+# [Moviles - Vinilos](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Home)
 ## Integrantes:
 
 | Nombres | Correo |
@@ -47,5 +47,8 @@
   - Desglosar el proyecto en tareas específicas y asignarlas a los miembros del equipo de manera clara y precisa. 
 
   - Definir fechas límite realistas para cada tarea y comunicarlas claramente a todos los involucrados. 
+
+
+## [Backlog](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Backlog)
 
 
