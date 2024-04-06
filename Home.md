@@ -51,6 +51,6 @@
 
 ## [Backlog](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Home)
 
-|HU###| Nombre| Descripción |
+|ID| Nombre| Descripción |
 |-|-|-|
 | | | |
