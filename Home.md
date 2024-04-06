@@ -32,7 +32,7 @@
 
 * Usar Git Flow: 
 
-  - Main, ramas de feature y cada rama debe tener PR. 
+  - Main, Releases,ramas de feature y cada rama debe tener PR. 
 
   - Se debe solicitar revisión de compañeros cuando todos aprueben se puede hacer el merge a main.  
 
