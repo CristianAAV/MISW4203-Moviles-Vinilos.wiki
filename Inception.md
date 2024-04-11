@@ -18,3 +18,6 @@
 # Reunión semana 1
 [Acta 1 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/14898141/Acta.1.Reunion.Aplicaciones.Moviles.pdf)
 
+
+# Reunión semana 2
+[Acta 2 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/14947562/Acta.2.Reunion.Aplicaciones.Moviles.pdf)
