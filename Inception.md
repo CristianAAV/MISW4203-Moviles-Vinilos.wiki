@@ -25,5 +25,5 @@
 # [Retrospectiva](https://miro.com/app/board/uXjVKTrQtB4=/)
 [Link](https://miro.com/app/board/uXjVKTrQtB4=/)
 ![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/74bf0366-31a1-4d11-82f5-309c18bc79f9)
-![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/2becefcb-cca2-4caa-9196-8d84ce632988)
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/6a83d75a-cd07-40db-be61-fd075999ddc2)
 
