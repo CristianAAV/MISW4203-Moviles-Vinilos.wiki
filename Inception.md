@@ -21,3 +21,9 @@
 
 # Reunión semana 2
 [Acta 2 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/14947562/Acta.2.Reunion.Aplicaciones.Moviles.pdf)
+
+# [Retrospectiva](https://miro.com/app/board/uXjVKTrQtB4=/)
+[Link](https://miro.com/app/board/uXjVKTrQtB4=/)
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/74bf0366-31a1-4d11-82f5-309c18bc79f9)
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/2becefcb-cca2-4caa-9196-8d84ce632988)
+
