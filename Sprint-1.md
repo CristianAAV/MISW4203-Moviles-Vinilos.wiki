@@ -17,7 +17,7 @@
 
 * Diagrama de Contexto
 
-![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/fc037516-6608-4fc6-8751-7c4b9df769a9)
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/ab9f4141-78d1-4609-bd44-7ab36aff1903)
 
 * Diagrama de Datos
 
