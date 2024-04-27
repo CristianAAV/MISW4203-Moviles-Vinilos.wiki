@@ -13,14 +13,12 @@
 
 * Diagrama de clases
 
-![datos-arquitectura semi drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/1b56f188-4b18-41fd-8222-e3e95b1350e8)
-
+![datos-ClasesSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/6f904d25-cf91-46d5-b99d-1d16320b0803)
 
 * Diagrama de Contexto
 
-![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/9a160dbe-6463-4369-81ff-c28040e8273f)
-
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/fc037516-6608-4fc6-8751-7c4b9df769a9)
 
 * Diagrama de Datos
 
-![datos-semi drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/09531e2d-1493-4e66-9089-d51f0f2e7a57)
+![datos-DatosSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/bf7a5144-e6ef-4b60-8229-803a5172fbd1)
