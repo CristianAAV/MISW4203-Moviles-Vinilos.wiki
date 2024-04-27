@@ -25,7 +25,7 @@
 
 * Diagrama de Componentes
 
-![componentes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/99b8f784-e7b6-4f65-95ec-6a761caa9b8d)
+![componentes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/322510a0-ca3f-4385-bbb7-100c61e30ab5)
 
 * Diagrama de Paquetes
 
