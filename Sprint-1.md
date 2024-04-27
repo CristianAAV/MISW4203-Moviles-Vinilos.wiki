@@ -21,4 +21,4 @@
 
 * Diagrama de Datos
 
-![datos-DatosSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/bf7a5144-e6ef-4b60-8229-803a5172fbd1)
+![datos-DatosSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/c6b5456c-05ff-4302-a17c-0a9c5685f239)
