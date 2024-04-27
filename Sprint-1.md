@@ -13,7 +13,7 @@
 
 * Diagrama de clases
 
-![datos-ClasesSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/6f904d25-cf91-46d5-b99d-1d16320b0803)
+![Diagrama_datos-ClasesSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/64a08677-51b7-4580-8c96-81677cee0542)
 
 * Diagrama de Contexto
 
