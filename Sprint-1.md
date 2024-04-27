@@ -22,3 +22,15 @@
 * Diagrama de Datos
 
 ![datos-DatosSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/c6b5456c-05ff-4302-a17c-0a9c5685f239)
+
+* Diagrama de Componentes
+
+![componentes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/99b8f784-e7b6-4f65-95ec-6a761caa9b8d)
+
+* Diagrama de Paquetes
+
+![paquetes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/3ad581e1-3d89-4028-8be2-90e50ad2cdbb)
+
+
+
+
