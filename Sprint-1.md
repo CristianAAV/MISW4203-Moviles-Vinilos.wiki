@@ -29,7 +29,7 @@
 
 * Diagrama de Paquetes
 
-![paquetes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/3ad581e1-3d89-4028-8be2-90e50ad2cdbb)
+![paquetes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/2ba9394f-eb3d-4572-b968-c74198125079)
 
 
 
