@@ -23,6 +23,20 @@
 | PRUEBA 3                   | 20/10/2023          | Oscar Manco      | Visualización de detalles de álbum     | Funcional                        | Positivo                                     | Detalles del álbum seleccionado.                              | [Ver video](https://youtu.be/SCSrcf_TJ-8)                     | Ninguno                                      |
 | PRUEBA 4                   | 20/10/2023          | Juan Vallejos    | Instalación y Apertura de la APK en diferentes dispositivos móviles Android | Funcional                        | Positivo                                     | Instalar la aplicación en diferentes móviles Android y verificar no que presente, errores de instalación. | [Ver video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_vallejosg_uniandes_edu_co/EWnesK6lHxdDvADaKG0OrDABZNex6h3vpQB5oayi02Kk9g?e=frb877) | Ninguno                                      |
 
+### Pruebas unitarias
+Las pruebas unitarias fueron desarrolladas con JUnit y mockito
+| Nombre de Archivo        | Identificación de la Prueba | Estado    |
+|--------------------------|------------------------------|-----------|
+| DataItemAlbumsTests.kt  | testDataItemAlbums           | Exitoso   |
+| DataItemAlbumsTests.kt  | testTrack                    | Exitoso   |
+| DataItemAlbumsTests.kt  | testPerformer                | Exitoso   |
+| DataItemAlbumsTests.kt  | testComment                  | Exitoso   |
+| AlbumsRepositoryTest.kt | `getAlbumsFlow`              | Exitoso   |
+| AlbumsRepositoryTest.kt | `getAlbumFlow`               | Exitoso   |
+| AlbumsRepositoryTest.kt | `getAlbumsFlow`              | Exitoso   |
+| AlbumsRepositoryTest.kt | `all albums should have specified properties` | Exitoso   |
+
+
 
 ## Diagramas de arquitectura 
 
