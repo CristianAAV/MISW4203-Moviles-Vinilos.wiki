@@ -27,10 +27,10 @@
 Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | Nombre de Archivo        | Identificación de la Prueba | Estado    |
 |--------------------------|------------------------------|-----------|
-| DataItemAlbumsTests.kt  | testDataItemAlbums           | Exitoso   |
-| DataItemAlbumsTests.kt  | testTrack                    | Exitoso   |
-| DataItemAlbumsTests.kt  | testPerformer                | Exitoso   |
-| DataItemAlbumsTests.kt  | testComment                  | Exitoso   |
+| DataItemAlbumsTests.kt  | `testDataItemAlbums`           | Exitoso   |
+| DataItemAlbumsTests.kt  | `testTrack`                    | Exitoso   |
+| DataItemAlbumsTests.kt  | `testPerformer`                | Exitoso   |
+| DataItemAlbumsTests.kt  | `testComment`                  | Exitoso   |
 | AlbumsRepositoryTest.kt | `getAlbumsFlow`              | Exitoso   |
 | AlbumsRepositoryTest.kt | `getAlbumFlow`               | Exitoso   |
 | AlbumsRepositoryTest.kt | `getAlbumsFlow`              | Exitoso   |
