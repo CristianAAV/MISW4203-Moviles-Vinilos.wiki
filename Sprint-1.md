@@ -7,8 +7,7 @@
 [Acta 4 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15124912/Acta.4.Reunion.Aplicaciones.Moviles.pdf)
 
 ## Estrategia de pruebas
-[Estrategia de pruebas.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15143024/Estrategia.de.pruebas.pdf)
-
+[Estrategia de pruebas.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15143035/Estrategia.de.pruebas.pdf)
 
  ### Recursos Económicos para la contratación de servicios/personal y distribución de esfuerzo
 [Presupuesto y distribucion de esfuerzo.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15143006/Presupuesto.y.distribucion.de.esfuerzo.xlsx)
