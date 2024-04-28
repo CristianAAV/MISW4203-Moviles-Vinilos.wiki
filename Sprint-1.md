@@ -7,7 +7,8 @@
 [Acta 4 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15124912/Acta.4.Reunion.Aplicaciones.Moviles.pdf)
 
 ## Estrategia de pruebas
-[Estrategias de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/e_chaparroa_uniandes_edu_co/EVcWF2AtLuBKozMhlWk9kKsBmBi67tsU5s8KNyW4WFNmRg?e=BIFfMq)
+[Estrategia de pruebas.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15143015/Estrategia.de.pruebas.pdf)
+
  ### Recursos Económicos para la contratación de servicios/personal y distribución de esfuerzo
 [Presupuesto y distribucion de esfuerzo.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15143006/Presupuesto.y.distribucion.de.esfuerzo.xlsx)
  ### Inventario de pruebas exploratorias
