@@ -36,7 +36,13 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | AlbumsRepositoryTest.kt | `getAlbumsFlow`              | Exitoso   |
 | AlbumsRepositoryTest.kt | `all albums should have specified properties` | Exitoso   |
 
-
+### Pruebas E2E
+| Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester     | Funcionalidad                            | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario                                             | Enlace a video de la prueba                                     | Errores encontrados (Id de las incidencias) |
+|----------------------------|---------------------|------------------|------------------------------------------|----------------------------------|----------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|--------------------------------------------|
+| PRUEBA 1                   | 28/04/2023          | Cristian Arias   | Validacion del titulo de la app         | Funcional                        | Positivo                                     | validar que en la navegacion de la pagina se vea el titulo                            |                    | Ninguno                                      |
+| PRUEBA 2                   | 28/04/2023          | Emerson Chaparro | Validacion del titulo del album     | Funcional                        | Positivo                                     | Validar que se cargue el nombre del primer album de la base de datos                                                |      | Ninguno                                      |
+| PRUEBA 3                   | 28/04/2023          | Juan Vallejos     | Validacion performance del album    | Funcional                        | Positivo                                     | Validacion  que el aplicativo cargue el nombre de el performance de un album de la BD                            |                     | Ninguno                                      |
+| PRUEBA 4                   | 28/04/2023          | Oscar Manco    |  Navegacion a otra actividad (detalle album)| Funcional                        | Positivo                                     | Se valida que el aplicativo navega correctamente cuando precionamos el btn detalle de un album, e identificamos que existe un componenete de la segunda actividad |  | Ninguno                                      |
 
 ## Diagramas de arquitectura 
 
