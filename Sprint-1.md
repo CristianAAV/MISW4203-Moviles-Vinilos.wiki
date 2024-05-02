@@ -70,7 +70,8 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 ## Grafico de velocidad
 ![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/25471150-4c8b-4b8d-8e92-7299b5290fee)
 
-## Retrospectiva Star Fish
+## [Retrospectiva Star Fish](https://miro.com/app/board/uXjVKNuxoWI=/?share_link_id=540800696182)
+
 * Retrospectiva
 
 ![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/98fb820e-f39d-4856-bfda-d52247ab4459)
