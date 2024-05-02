@@ -67,5 +67,19 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 ![paquetes](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/2ba9394f-eb3d-4572-b968-c74198125079)
 
 
+## Grafico de velocidad
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/25471150-4c8b-4b8d-8e92-7299b5290fee)
+
+## Retrospectiva Star Fish
+* Retrospectiva
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/98fb820e-f39d-4856-bfda-d52247ab4459)
+
+
+* Decisiones
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/4d6f62e8-5f89-4e9a-8655-fde6096ae1c6)
+
+
 
 
