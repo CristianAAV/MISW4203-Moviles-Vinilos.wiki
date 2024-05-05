@@ -1,5 +1,6 @@
 # [Moviles - Vinilos](https://github.com/CristianAAV/MISW4203-Moviles/wiki)
 * [1. Inception](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Inception)
 * [2. Sprint 1](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Sprint-1)
+  * [Retrospectiva](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Sprint-1#retrospectiva-star-fish)
 * [3. Sprint 2](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Sprint-2)
 * [4. Sprint 3](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/wiki/Sprint-3)
