@@ -3,7 +3,7 @@
 # Reunión semana 5
 [Acta 5 reunion Aplicaciones Moviles .pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15214960/Acta.5.reunion.Aplicaciones.Moviles.pdf)
 
-
+# Resultado de pruebas
 ## Pruebas unitarias
 Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | Nombre de Archivo           | Identificación de la Prueba                                         | Estado  |
