@@ -5,7 +5,7 @@
 
 # Resultado de pruebas
 
-##Pruebas exploratorias
+## Pruebas exploratorias
 | Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester    | Funcionalidad                                     | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario                                            | Enlace a video de la prueba                                       | Errores encontrados (Id de las incidencias)        |
 |----------------------------|---------------------|-----------------|---------------------------------------------------|---------------------------------|-------------------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------|
 | PRUEBA 5                   | 08/05/2024          | Cristian Arias  | Prueba de los botones detalles y volver de cada categoría | Funcional                       | Positivo                               | Realizar la prueba de la funcionalidad de los botones de detalles y volver de los detalles. | [Video](https://youtube.com/shorts/oCyFnGi58Y4)               | [Issue #131](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/issues/131) |
