@@ -4,6 +4,17 @@
 [Acta 5 reunion Aplicaciones Moviles .pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15214960/Acta.5.reunion.Aplicaciones.Moviles.pdf)
 
 # Resultado de pruebas
+
+##Pruebas exploratorias
+| Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester    | Funcionalidad                                     | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario                                            | Enlace a video de la prueba                                       | Errores encontrados (Id de las incidencias)        |
+|----------------------------|---------------------|-----------------|---------------------------------------------------|---------------------------------|-------------------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------|
+| PRUEBA 5                   | 08/05/2024          | Cristian Arias  | Prueba de los botones detalles y volver de cada categoría | Funcional                       | Positivo                               | Realizar la prueba de la funcionalidad de los botones de detalles y volver de los detalles. | [Video](https://youtube.com/shorts/oCyFnGi58Y4)               | [Issue #131](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/issues/131) |
+| PRUEBA 6                   | 11/05/2024          | Juan Vallejos   | Verificar detalles Artistas                       | Funcional                       | Positivo                               | Verificar que al hacer clic en el listado de los artistas se ve el detalle de dicho artista. | [Video](https://www.youtube.com/shorts/is9ROOThYhs)           | Ninguno                                                 |
+| PRUEBA 7                   | 08/05/2024          | Oscar Manco      | Desplazamiento por las categorías de la aplicación | Funcional                       | Positivo                               | Realizar desplazamiento por las categorías de la aplicación validando la funcionalidad normal de cada lista. | [Video](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/147566679/c1a67643-f27b-4bf7-b894-e30795fc1173) | [Issue #129](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/issues/129) |
+| PRUEBA 8                   | 11/05/2023          | Emerson Chaparro | Verificar detalles coleccionistas                 | Funcional                       | Positivo                               | Verificar que al hacer clic en el listado de los Coleccionistas se ve el detalle de dicho artista. | [Video](https://youtu.be/9g3L38ENbOE)                          | Ninguno                                                 |
+
+
+
 ## Pruebas unitarias
 Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | Nombre de Archivo           | Identificación de la Prueba                                         | Estado  |
