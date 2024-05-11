@@ -24,3 +24,9 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_DifferentNames                         | Exitoso |
 | DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_Null                                   | Exitoso |
 | DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_DifferentType                          | Exitoso |
+
+# Microoptimización de Código
+Tras realizar un análisis exhaustivo en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
+[Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
+
+
