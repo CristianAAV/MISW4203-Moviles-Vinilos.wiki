@@ -25,6 +25,49 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_Null                                   | Exitoso |
 | DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_DifferentType                          | Exitoso |
 
+
+## Pruebas e2e
+Las pruebas e2e fueron desarrolladas con Appium, WebDriverio y UIAutomator2
+
+| Nombre de Archivo           | Identificación de la Prueba                                         | Estado  |
+|-----------------------------|---------------------------------------------------------------------|---------|
+| albums.detalles.e2e.js     | should navigate to details activity when "Detalles" button is clicked | Exitoso |
+| albums.detalles.e2e.js     | should display the detail album title on the screen                  | Exitoso |
+| albums.detalles.e2e.js     | should display the detail album performer on the screen              | Exitoso |
+| albums.detalles.e2e.js     | should display the detail album genre on the screen                  | Exitoso |
+| albums.detalles.e2e.js     | should display the detail album date on the screen                   | Exitoso |
+| albums.detalles.e2e.js     | should display the detail album date on the screen                   | Exitoso |
+| albums.list.e2e.js         | should display the album title on the screen                         | Exitoso |
+| albums.list.e2e.js         | should display the album performer on the screen                     | Exitoso |
+| albums.list.e2e.js         | should display the button detalles on the screen                     | Exitoso |
+| albums.list.e2e.js         | should display the thir album performer on the screen                | Exitoso |
+| app.e2e.js                 | should display the app title on the screen                           | Exitoso |
+| app.e2e.js                 | should display the app tab Albums on the screen                      | Exitoso |
+| app.e2e.js                 | should display the app tab Artistas on the screen                    | Exitoso |
+| app.e2e.js                 | should display the app tab Coleccionistas on the screen              | Exitoso |
+| artist.detalles.e2e.js     | should navigate to details activity when "Detalles" button is clicked | Exitoso |
+| artist.detalles.e2e.js     | should display the detail Artist name on the screen                  | Exitoso |
+| artist.detalles.e2e.js     | should display the cover of artist detail on the screen              | Exitoso |
+| artist.detalles.e2e.js     | should display the detail description artist on the screen           | Exitoso |
+| artist.detalles.e2e.js     | should display the detail artist albums on the screen                | Exitoso |
+| artista.list.e2e.js        | should display the Artista Name on the list screen                   | Exitoso |
+| artista.list.e2e.js        | should display the artist name on the screen                         | Exitoso |
+| artista.list.e2e.js        | should display the second artist name  on the screen                 | Exitoso |
+| artista.list.e2e.js        | should display the button detalles of artista on the screen          | Exitoso |
+| artista.list.e2e.js        | should display the cover of artist on the screen                     | Exitoso |
+| collector.detalles.e2e.js | should navigate to details activity when "Detalles" button is clicked | Exitoso |
+| collector.detalles.e2e.js | should display the detail Collector name on the screen               | Exitoso |
+| collector.detalles.e2e.js | should display the number of collector detail on the screen          | Exitoso |
+| collector.detalles.e2e.js | should display the email of collector detail on the screen           | Exitoso |
+| collector.detalles.e2e.js | should display the album of collector detail on the screen           | Exitoso |
+| collector.detalles.e2e.js | should display the artis of collector detail on the screen           | Exitoso |
+| collector.list.e2e.js      | should display the Collector Name on the list screen                 | Exitoso |
+| collector.list.e2e.js      | should display the second Collector Name on the list screen          | Exitoso |
+| collector.list.e2e.js      | should display the thir Collector Name on the list screen            | Exitoso |
+| collector.list.e2e.js      | should display the button detalles of collector on the screen        | Exitoso |
+
+* Spec Files:      7 passed, 7 total (100% completed) in 00:02:12
+
 # Microoptimización de Código
 Tras realizar un análisis en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
 [Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
