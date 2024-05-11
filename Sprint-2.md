@@ -72,4 +72,6 @@ Las pruebas e2e fueron desarrolladas con Appium, WebDriverio y UIAutomator2
 Tras realizar un análisis en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
 [Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
 
+# Análisis de rendimiento
+[Análisis de rendimiento.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15284233/Analisis.de.rendimiento.pdf)
 
