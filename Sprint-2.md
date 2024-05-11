@@ -2,6 +2,8 @@
 
 # Reunión semana 5
 [Acta 5 reunion Aplicaciones Moviles .pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15214960/Acta.5.reunion.Aplicaciones.Moviles.pdf)
+[Acta 6 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15284413/Acta.6.Reunion.Aplicaciones.Moviles.pdf)
+
 
 # Resultado de pruebas
 
