@@ -14,7 +14,8 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 | CollectorsRepositoryTest.kt | testGetCollectorFlow_error                                           | Exitoso |
 | ArtistRepositoryTest.kt     | test getArtistFlow returns empty list                                | Exitoso |
 | ArtistRepositoryTest.kt     | test getArtistDetalleFlow with invalid artistId returns null         | Exitoso |
-| ArtistRepositoryTest.kt     | test getPrizeFlow with invalid prizeId returns null                   | Exitoso |
+| ArtistRepositoryTest.kt     | test getPrizeFlow with invalid prizeId returns null         | Exitoso |
+| ArtistRepositoryTest.kt     | test getPrizeFlow returns prize                  | Exitoso |
 | DataItemArtistaTest.kt     | testDataItemArtistaToString                                           | Exitoso |
 | DataItemArtistaTest.kt     | testDataItemArtistaEquality                                           | Exitoso |
 | DataItemArtistaTest.kt     | testDataItemArtistaHashCode                                           | Exitoso |
