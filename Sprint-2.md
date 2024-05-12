@@ -11,6 +11,7 @@
 ## Pruebas exploratorias
 
 [Estrategia de pruebas Sprint 2.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285089/Estrategia.de.pruebas.Sprint.2.pdf)
+
 [Inventario de pruebas exploratorias sprint_2.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285090/Inventario.de.pruebas.exploratorias.sprint_2.xlsx)
 
 | Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester    | Funcionalidad                                     | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario                                            | Enlace a video de la prueba                                       | Errores encontrados (Id de las incidencias)        |
