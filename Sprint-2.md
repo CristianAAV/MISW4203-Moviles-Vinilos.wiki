@@ -105,6 +105,7 @@ Informe de pruebas: [PROFILE PERFORMER.pdf](https://github.com/CristianAAV/MISW4
 Tras realizar un análisis en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
 [Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
 
-# Análisis de rendimiento
-[Análisis de rendimiento.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15284233/Analisis.de.rendimiento.pdf)
+# Análisis de desempeño
+[Análisis de desempeño.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285193/Analisis.de.desempeno.pdf)
+
 
