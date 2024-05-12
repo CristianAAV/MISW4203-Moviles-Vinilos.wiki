@@ -92,6 +92,10 @@ Informe de pruebas: [PROFILE PERFORMER.pdf](https://github.com/CristianAAV/MISW4
 | Samsung A22 5G | Prueba de perfilamiento Profile App Complete Data sobre Samsung A22 5G  | [Celular](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/3f582062-a089-42ad-ad34-288e3a756826) <br> [Profile App Complete Data](https://youtu.be/v1bKF5y1m28)| Exitoso |
 | Samsung M31  |Prueba de perfilamiento Profile App Complete Data sobre Samsung M31 | [Celular](https://youtu.be/BGCl7919gxM) <br> [Profile App Complete Data](https://youtu.be/MMX6emv4CdM)| Exitoso |
 
+# Uso de hilos secundarios
+[Trabajos en hilos secundarios.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285082/Trabajos.en.hilos.secundarios.pdf)
+
+
 # Microoptimización de Código
 Tras realizar un análisis en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
 [Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
