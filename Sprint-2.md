@@ -10,7 +10,7 @@
 
 ## Pruebas exploratorias
 
-[Estrategia de pruebas Sprint 2.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285089/Estrategia.de.pruebas.Sprint.2.pdf)
+[Sprint 2 - Estrategia de pruebas.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285114/Sprint.2.-.Estrategia.de.pruebas.pdf)
 
 [Inventario de pruebas exploratorias sprint_2.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285090/Inventario.de.pruebas.exploratorias.sprint_2.xlsx)
 
