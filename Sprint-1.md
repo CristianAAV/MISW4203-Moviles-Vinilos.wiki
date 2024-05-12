@@ -47,8 +47,8 @@ Las pruebas unitarias fueron desarrolladas con JUnit y mockito
 ## Diagramas de arquitectura 
 
 * Diagrama de clases
+![datos-ClasesSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/c1084f4f-476e-4844-aa2f-6808478a0252)
 
-![Diagrama_datos-ClasesSemi Completo drawio](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/64a08677-51b7-4580-8c96-81677cee0542)
 
 * Diagrama de Contexto
 
