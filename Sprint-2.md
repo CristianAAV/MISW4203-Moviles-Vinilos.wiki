@@ -83,6 +83,15 @@ Las pruebas e2e fueron desarrolladas con Appium, WebDriverio y UIAutomator2
 
 * Spec Files:      7 passed, 7 total (100% completed) in 00:02:12
 
+#Pruebas de Perfilamiento
+Informe de pruebas: [PROFILE PERFORMER.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285011/PROFILE.PERFORMER.pdf)
+
+| Dispositivo           | Identificación de la Prueba                               | Evidencias | Estado  |
+|-----------------------|-----------------------------------------------------------|------------|---------|
+| Tecno Pova 5          | Prueba de perfilamiento Profile App Complete Data sobre Tecno Pova 5 | [Celular](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/d66ba6c8-70a5-4063-b515-0668aa34e45b) <br> [Profile App Complete Data](https://youtu.be/_c1hIng1Bak)| Exitoso |
+| Samsung A22 5G | Prueba de perfilamiento Profile App Complete Data sobre Samsung A22 5G  | [Celular](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/3f582062-a089-42ad-ad34-288e3a756826) <br> [Profile App Complete Data](https://youtu.be/v1bKF5y1m28)| Exitoso |
+| Samsung M31  |Prueba de perfilamiento Profile App Complete Data sobre Samsung M31 | [Celular](https://youtu.be/BGCl7919gxM) <br> [Profile App Complete Data](https://youtu.be/MMX6emv4CdM)| Exitoso |
+
 # Microoptimización de Código
 Tras realizar un análisis en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
 [Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
