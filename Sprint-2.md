@@ -83,7 +83,7 @@ Las pruebas e2e fueron desarrolladas con Appium, WebDriverio y UIAutomator2
 
 * Spec Files:      7 passed, 7 total (100% completed) in 00:02:12
 
-#Pruebas de Perfilamiento
+# Pruebas de Perfilamiento:
 Informe de pruebas: [PROFILE PERFORMER.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285011/PROFILE.PERFORMER.pdf)
 
 | Dispositivo           | Identificación de la Prueba                               | Evidencias | Estado  |
