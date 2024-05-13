@@ -36,25 +36,23 @@ El Daos esta implementado para las listas quedan guardas en el cache por ende la
 
 ## Pruebas unitarias
 Las pruebas unitarias fueron desarrolladas con JUnit y mockito
-| Nombre de Archivo           | Identificación de la Prueba                                         | Estado  |
+| Nombre de Archivo           | Identificación de la Prueba                                          | Estado  |
 |-----------------------------|----------------------------------------------------------------------|---------|
-| CollectorsRepositoryTest.kt | testGetCollectorsFlow_success                                        | Exitoso |
 | CollectorsRepositoryTest.kt | testGetCollectorFlow_success                                         | Exitoso |
 | CollectorsRepositoryTest.kt | testGetCollectorsFlow_empty                                          | Exitoso |
 | CollectorsRepositoryTest.kt | testGetCollectorFlow_error                                           | Exitoso |
-| ArtistRepositoryTest.kt     | test getArtistFlow returns empty list                                | Exitoso |
 | ArtistRepositoryTest.kt     | test getArtistDetalleFlow with invalid artistId returns null         | Exitoso |
-| ArtistRepositoryTest.kt     | test getPrizeFlow with invalid prizeId returns null         | Exitoso |
-| ArtistRepositoryTest.kt     | test getPrizeFlow returns prize                  | Exitoso |
-| DataItemArtistaTest.kt     | testDataItemArtistaToString                                           | Exitoso |
-| DataItemArtistaTest.kt     | testDataItemArtistaEquality                                           | Exitoso |
-| DataItemArtistaTest.kt     | testDataItemArtistaHashCode                                           | Exitoso |
-| DataItemArtistaTest.kt     | testDataItemArtistaAlbumEquality                                      | Exitoso |
-| DataItemArtistaTest.kt     | testDataItemArtistaPerformerPrizeEquality                             | Exitoso |
-| DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_DifferentIds                           | Exitoso |
-| DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_DifferentNames                         | Exitoso |
-| DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_Null                                   | Exitoso |
-| DataItemCollectorsTest.kt  | testDataItemCollectorsEquality_DifferentType                          | Exitoso |
+| ArtistRepositoryTest.kt     | test getPrizeFlow with invalid prizeId returns null                  | Exitoso |
+| ArtistRepositoryTest.kt     | test getPrizeFlow returns prize                                      | Exitoso |
+| DataItemArtistaTest.kt      | testDataItemArtistaToString                                          | Exitoso |
+| DataItemArtistaTest.kt      | testDataItemArtistaEquality                                          | Exitoso |
+| DataItemArtistaTest.kt      | testDataItemArtistaHashCode                                          | Exitoso |
+| DataItemArtistaTest.kt      | testDataItemArtistaAlbumEquality                                     | Exitoso |
+| DataItemArtistaTest.kt      | testDataItemArtistaPerformerPrizeEquality                            | Exitoso |
+| DataItemCollectorsTest.kt   | testDataItemCollectorsEquality_DifferentIds                          | Exitoso |
+| DataItemCollectorsTest.kt   | testDataItemCollectorsEquality_DifferentNames                        | Exitoso |
+| DataItemCollectorsTest.kt   | testDataItemCollectorsEquality_Null                                  | Exitoso |
+| DataItemCollectorsTest.kt   | testDataItemCollectorsEquality_DifferentType                         | Exitoso |
 
 
 ## Pruebas e2e
@@ -62,7 +60,7 @@ Las pruebas e2e fueron desarrolladas con Appium, WebDriverio y UIAutomator2
 
 | Nombre de Archivo           | Identificación de la Prueba                                         | Estado  |
 |-----------------------------|---------------------------------------------------------------------|---------|
-| albums.detalles.e2e.js     | should navigate to details activity when "Detalles" button is clicked | Exitoso |
+| albums.detalles.e2e.js     | should navigate to details activity when "Detalles" button is clicked| Exitoso |
 | albums.detalles.e2e.js     | should display the detail album title on the screen                  | Exitoso |
 | albums.detalles.e2e.js     | should display the detail album performer on the screen              | Exitoso |
 | albums.detalles.e2e.js     | should display the detail album genre on the screen                  | Exitoso |
@@ -87,11 +85,11 @@ Las pruebas e2e fueron desarrolladas con Appium, WebDriverio y UIAutomator2
 | artista.list.e2e.js        | should display the button detalles of artista on the screen          | Exitoso |
 | artista.list.e2e.js        | should display the cover of artist on the screen                     | Exitoso |
 | collector.detalles.e2e.js | should navigate to details activity when "Detalles" button is clicked | Exitoso |
-| collector.detalles.e2e.js | should display the detail Collector name on the screen               | Exitoso |
-| collector.detalles.e2e.js | should display the number of collector detail on the screen          | Exitoso |
-| collector.detalles.e2e.js | should display the email of collector detail on the screen           | Exitoso |
-| collector.detalles.e2e.js | should display the album of collector detail on the screen           | Exitoso |
-| collector.detalles.e2e.js | should display the artis of collector detail on the screen           | Exitoso |
+| collector.detalles.e2e.js | should display the detail Collector name on the screen                | Exitoso |
+| collector.detalles.e2e.js | should display the number of collector detail on the screen           | Exitoso |
+| collector.detalles.e2e.js | should display the email of collector detail on the screen            | Exitoso |
+| collector.detalles.e2e.js | should display the album of collector detail on the screen            | Exitoso |
+| collector.detalles.e2e.js | should display the artis of collector detail on the screen            | Exitoso |
 | collector.list.e2e.js      | should display the Collector Name on the list screen                 | Exitoso |
 | collector.list.e2e.js      | should display the second Collector Name on the list screen          | Exitoso |
 | collector.list.e2e.js      | should display the thir Collector Name on the list screen            | Exitoso |
