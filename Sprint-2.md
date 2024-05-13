@@ -12,7 +12,8 @@
 
 [Sprint 2 - Estrategia de pruebas.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285114/Sprint.2.-.Estrategia.de.pruebas.pdf)
 
-[Inventario de pruebas exploratorias sprint_2.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285090/Inventario.de.pruebas.exploratorias.sprint_2.xlsx)
+[Sprint 2 - Inventario de pruebas exploratorias.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15288684/Sprint.2_Inventario.de.pruebas.exploratorias.xlsx)
+
 
 | Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester    | Funcionalidad                                     | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario                                            | Enlace a video de la prueba                                       | Errores encontrados (Id de las incidencias)        |
 |----------------------------|---------------------|-----------------|---------------------------------------------------|---------------------------------|-------------------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------|
@@ -20,6 +21,8 @@
 | PRUEBA 6                   | 11/05/2024          | Juan Vallejos   | Verificar detalles Artistas                       | Funcional                       | Positivo                               | Verificar que al hacer clic en el listado de los artistas se ve el detalle de dicho artista. | [Video](https://www.youtube.com/shorts/is9ROOThYhs)           | Ninguno                                                 |
 | PRUEBA 7                   | 08/05/2024          | Oscar Manco      | Desplazamiento por las categorías de la aplicación | Funcional                       | Positivo                               | Realizar desplazamiento por las categorías de la aplicación validando la funcionalidad normal de cada lista. | [Video](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/147566679/c1a67643-f27b-4bf7-b894-e30795fc1173) | [Issue #129](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/issues/129) |
 | PRUEBA 8                   | 11/05/2023          | Emerson Chaparro | Verificar detalles coleccionistas                 | Funcional                       | Positivo                               | Verificar que al hacer clic en el listado de los Coleccionistas se ve el detalle de dicho artista. | [Video](https://youtu.be/9g3L38ENbOE)                          | Ninguno                                                 |
+| PRUEBA 9                  | 12/05/2023          | Cristian Arias | Validacion funcionamiento Daos Lista de Albums - Artistas - Coleccionistas                 | Funcional                       | Positivo                               | Verificar que al hacer clic en el listado de los Coleccionistas se ve el detalle de dicho artista. | [Video](https://youtu.be/8Yjop8QChBQ)                          | https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/issues/147 <br> https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/issues/146|
+
 
 
 
