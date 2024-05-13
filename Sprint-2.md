@@ -5,6 +5,14 @@
 
 [Acta 6 Reunión Aplicaciones Móviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15284413/Acta.6.Reunion.Aplicaciones.Moviles.pdf)
 
+# Utilizacion DaoS.
+El Daos esta implementado para las listas quedan guardas en el cache por ende las listas quedan almacenadas y se pueden consultar sin tener internet. 
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/cfb4a6af-2d0c-45fc-b8a1-e6658a6e643d)
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/81267811-70a2-4fd1-8427-7ec0c50a5945)
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/46d15d1b-9d0d-4b72-9e98-67ffc7bb565c)
+
+[Video Funcionamiento y errores de la implementacion Daos](https://youtu.be/8Yjop8QChBQ)
 
 # Resultado de pruebas
 
