@@ -17,6 +17,7 @@ El Daos esta implementado para las listas quedan guardas en el cache por ende la
 
 
 ## Grafico de velocidad
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/c7f309e3-b4d2-41fd-8e06-4b50b67edfd7)
 
 ## [Retrospectiva Star Fish]()
 
