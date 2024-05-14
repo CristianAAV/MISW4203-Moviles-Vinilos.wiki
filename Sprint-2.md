@@ -14,6 +14,15 @@ El Daos esta implementado para las listas quedan guardas en el cache por ende la
 
 [Video Funcionamiento y errores de la implementacion Daos](https://youtu.be/8Yjop8QChBQ)
 
+
+
+## Grafico de velocidad
+
+## [Retrospectiva Star Fish]()
+
+* Retrospectiva
+
+
 # Resultado de pruebas
 
 ## Pruebas exploratorias
