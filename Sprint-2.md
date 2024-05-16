@@ -127,4 +127,12 @@ Tras realizar un análisis en SonarQube y Android Studio, se han implementado la
 # Análisis de desempeño
 [Análisis de desempeño.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285193/Analisis.de.desempeno.pdf)
 
+* [Retrospectiva](https://miro.com/app/board/uXjVKINzf50=/?share_link_id=738710514451)
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/1f9cea6d-7360-4335-956a-d0e9b1a85d02)
+
+* Decisiones
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/bd97096a-1f1e-4ba8-852e-cb3d5c724f0c)
+
 
