@@ -14,7 +14,7 @@ Para todas las pruebas generamos 1000 eventos, eso esta reflejado en el parametr
 - adb shell monkey -p com.example.mis4203movilvinilosjpc -v 1000
 - [resultados](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15424611/prueba01.txt)
 
-2. Generamos los eventos ignorando eventos que causen algun error en el sistema
+2. Generamos los eventos ignorando aquellos que causen algun error en el sistema
 - adb shell monkey -p com.example.mis4203movilvinilosjpc --ignore-crashes -v 1000
 - [resultados](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15424637/prueba02.txt)
 
