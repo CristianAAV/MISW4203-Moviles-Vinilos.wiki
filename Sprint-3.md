@@ -26,3 +26,9 @@ Para todas las pruebas generamos 1000 eventos, eso esta reflejado en el parametr
 - adb shell monkey -p com.example.mis4203movilvinilosjpc --pct-touch 40 --pct-motion 30 --pct-trackball 30 -v 1000
 - [resultados](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15424650/prueba04.txt)
 
+# Resultados de la ejecucion de las herramientas de accesibilidad
+Luego de instalar la aplicacion sugerida (Test de Accesibilidad), se procedio a ejecutar el analisis de acuerdo a las instrucciones indicadas, a continuacion detallamos el video demostrativo de la ejecucion de la herramienta asi como los resultados obtenidos:
+- [demostracion](https://www.youtube.com/shorts/_ra1gD_huGs)
+- [resultado de la evaluacion](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15425299/results_Vinylos-E18_2024-05-23-18_50_53.zip)
+
+
