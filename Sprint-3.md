@@ -31,4 +31,14 @@ Luego de instalar la aplicacion sugerida (Test de Accesibilidad), se procedio a 
 - [demostracion](https://www.youtube.com/shorts/_ra1gD_huGs)
 - [resultado de la evaluacion](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15425299/results_Vinylos-E18_2024-05-23-18_50_53.zip)
 
+# [Retrospectiva](https://miro.com/app/board/uXjVKEJZPl4=/?share_link_id=762376649489)
+* Retrospectiva
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/b27b6a7e-3eb9-45c6-b44a-d7ec9b62981a)
+
+* Compromisos y Acciones de mejora
+
+![image](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/e8dec682-073f-4392-9045-216a80c7d229)
+
+
 
