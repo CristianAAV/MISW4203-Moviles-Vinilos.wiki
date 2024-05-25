@@ -233,6 +233,14 @@ Luego de instalar la aplicacion sugerida (Test de Accesibilidad), se procedio a 
 - [demostracion](https://www.youtube.com/shorts/_ra1gD_huGs)
 - [resultado de la evaluacion](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15425299/results_Vinylos-E18_2024-05-23-18_50_53.zip)
 
+# Uso de hilos secundarios
+[Trabajos en hilos secundarios.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285082/Trabajos.en.hilos.secundarios.pdf)
+
+
+# Microoptimización de Código
+Tras realizar un análisis en SonarQube y Android Studio, se han implementado las siguientes microoptimizaciones:
+[Micro-optimizaciones.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15281281/Micro-optimizaciones.pdf)
+
 # Demostracion de la implementación de Internacionalizacion
 Luego de implementar la internacionalización a nuestro proyecto, podemos apreciar que los textos se encuentran en 2 idiomas:
 1. Español
