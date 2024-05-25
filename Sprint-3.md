@@ -11,7 +11,18 @@
 [Inventario de pruebas exploratorias.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445279/Inventario.de.pruebas.exploratorias.xlsx)
 
 # Prueba de perfilamiento
-[Prueba_de_desempeño.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445244/Prueba_de_desempeno.pdf)
+[Prueba de perfilamiento.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445244/Prueba_de_desempeno.pdf)
+
+* Samsung M31
+https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/87702dee-3bb4-49af-8db4-aed7f9aec215
+
+* Redmi Note 12
+https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/ba69f04a-fcd7-4a6f-9d73-5255666f1be3
+
+*Samsung A22
+https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/e8f94463-99a1-444d-9e88-06af2193221b
+
+
 
 # Analisis de desempeño
 [Análisis de desempeño I3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445037/Analisis.de.desempeno.I3.pdf)
@@ -28,6 +39,7 @@ Las pruebas unitarias fueron desarrolladas con JUnit y Mockito
 | AlbumsRepositoryTest.kt    | testPostCreacionAlbums_shouldPassCorrectDataToService    | Exitoso  |
 
 # Pruebas E2E
+ * [Video Pruebas E2E](https://youtu.be/eZmErbH_jFg)
 
 ## spec" Reporter:
 ------------------------------------------------------------------
