@@ -16,13 +16,17 @@
 * Samsung M31
 https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/87702dee-3bb4-49af-8db4-aed7f9aec215
 
+https://youtu.be/GJ_kURF3O1o - Samsung M31
+
 * Redmi Note 12
 https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/ba69f04a-fcd7-4a6f-9d73-5255666f1be3
+
+https://youtu.be/nPKSjWgbDD8 - Redmin note 12
 
 *Samsung A22
 https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/e8f94463-99a1-444d-9e88-06af2193221b
 
-
+https://youtu.be/sAGAyhFzd6A - Samsung A22
 
 # Analisis de desempeño
 [Análisis de desempeño I3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445037/Analisis.de.desempeno.I3.pdf)
