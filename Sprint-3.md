@@ -46,6 +46,17 @@ Luego de instalar la aplicacion sugerida (Test de Accesibilidad), se procedio a 
 - [demostracion](https://www.youtube.com/shorts/_ra1gD_huGs)
 - [resultado de la evaluacion](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15425299/results_Vinylos-E18_2024-05-23-18_50_53.zip)
 
+# Demostracion de la implementación de Internacionalizacion
+Luego de implementar la internacionalización a nuestro proyecto, podemos apreciar que los textos se encuentran en 2 idiomas:
+1. Español
+
+![app_spanish](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/b1f54ab5-7d6a-4848-803b-89786bdac29d)
+
+2. Ingles
+
+![app_english](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/cb47247e-ab7c-4a56-8763-8ec525a29f39)
+
+3. Podemos apreciar una muestra del cambio de idioma de la aplicaicon modificando las configuraciones del telefono: [demo](https://youtube.com/shorts/tA4Ylgj-5kQ)
 # [Retrospectiva](https://miro.com/app/board/uXjVKEJZPl4=/?share_link_id=762376649489)
 * Retrospectiva
 
