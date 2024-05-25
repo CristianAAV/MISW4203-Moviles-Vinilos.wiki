@@ -6,6 +6,18 @@
 # Estrategia de pruebas
 [Estrategia de prueba.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15372855/Estrategia.de.prueba.pdf)
 
+# Resultado de pruebas
+## Pruebas unitarias
+Las pruebas unitarias fueron desarrolladas con JUnit y Mockito
+
+| Nombre de Archivo          | Identificación de la Prueba                              | Estado   |
+|----------------------------|----------------------------------------------------------|----------|
+| AlbumsRepositoryTest.kt    | testPostCommentsAlbums_shouldCallAlbumsService           | Exitoso  |
+| AlbumsRepositoryTest.kt    | testPostCreacionAlbums_shouldCallAlbumsService           | Exitoso  |
+| AlbumsRepositoryTest.kt    | testPostCommentsAlbums_shouldPassCorrectDataToService    | Exitoso  |
+| AlbumsRepositoryTest.kt    | testPostCreacionAlbums_shouldPassCorrectDataToService    | Exitoso  |
+
+
 
 # Resultados de la ejecucion de pruebas de reconocimiento - Monkeys
 Para todas las pruebas generamos 1000 eventos, eso esta reflejado en el parametro "-v 1000", en ninguna de las 4 pruebas se evidenciaron errores o ANRs, los comandos udtilizados y los resultados se detallan a continuacion:
