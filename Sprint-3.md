@@ -16,17 +16,13 @@
 * Samsung M31
 https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/87702dee-3bb4-49af-8db4-aed7f9aec215
 
-https://youtu.be/GJ_kURF3O1o - Samsung M31
-
 * Redmi Note 12
 https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/ba69f04a-fcd7-4a6f-9d73-5255666f1be3
-
-https://youtu.be/nPKSjWgbDD8 - Redmin note 12
 
 *Samsung A22
 https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142316997/e8f94463-99a1-444d-9e88-06af2193221b
 
-https://youtu.be/sAGAyhFzd6A - Samsung A22
+
 
 # Analisis de desempeño
 [Análisis de desempeño I3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445037/Analisis.de.desempeno.I3.pdf)
@@ -236,6 +232,10 @@ Para todas las pruebas generamos 1000 eventos, eso esta reflejado en el parametr
 Luego de instalar la aplicacion sugerida (Test de Accesibilidad), se procedio a ejecutar el analisis de acuerdo a las instrucciones indicadas, a continuacion detallamos el video demostrativo de la ejecucion de la herramienta asi como los resultados obtenidos:
 - [demostracion](https://www.youtube.com/shorts/_ra1gD_huGs)
 - [resultado de la evaluacion](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15425299/results_Vinylos-E18_2024-05-23-18_50_53.zip)
+
+Adicionalmente, colocamos etiquetas como "ContentDescription" y "semantics" en nuestro codigo:
+
+![accesibilidad_codigo](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/assets/142269475/7144fda7-7fac-47ec-b9c6-14fff3c4b7ee)
 
 # Uso de hilos secundarios
 [Trabajos en hilos secundarios.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15285082/Trabajos.en.hilos.secundarios.pdf)
