@@ -8,6 +8,9 @@
 # Estrategia de pruebas
 [Estrategia de prueba.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15372855/Estrategia.de.prueba.pdf)
 
+# Analisis de desempeño
+[Análisis de desempeño I3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445037/Analisis.de.desempeno.I3.pdf)
+
 # Resultado de pruebas
 ## Pruebas unitarias
 Las pruebas unitarias fueron desarrolladas con JUnit y Mockito
