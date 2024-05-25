@@ -2,6 +2,7 @@
 
 # Reuniones
 [acta-7-aplicaciones-moviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15340393/acta-7-aplicaciones-moviles.pdf)
+
 [acta-8-aplicaciones-moviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15441544/acta-8-aplicaciones-moviles.pdf)
 
 # Estrategia de pruebas
