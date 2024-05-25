@@ -27,6 +27,173 @@ Las pruebas unitarias fueron desarrolladas con JUnit y Mockito
 | AlbumsRepositoryTest.kt    | testPostCommentsAlbums_shouldPassCorrectDataToService    | Exitoso  |
 | AlbumsRepositoryTest.kt    | testPostCreacionAlbums_shouldPassCorrectDataToService    | Exitoso  |
 
+# Pruebas E2E
+
+## spec" Reporter:
+------------------------------------------------------------------
+
+* » \test_e2e\specs\albums.comentar.e2e.js
+
+* Test Comment Album
+
+   ✓ should navigate to details activity when "Enviar" exits
+
+   ✓ should display the detail album text label commets on the screen
+
+   ✓ should display the detail album text comments on the screen
+
+   ✓ should display the detail album write comment on the screen
+
+   ✓ should display the detail album comment album on the screen
+ 
+5 passing (21.6s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\albums.create.e2e.js
+
+* test albums create
+
+   ✓ should display the album create field nombre on the screen
+
+   ✓ should display the album create field Artista on the screen
+
+   ✓ should display the album create field Genero on the screen
+
+   ✓ should display the album create field Record on the screen
+
+   ✓ should display the album create field Record on the screen
+
+   ✓ should display the album create field descripcion on the screen
+
+   ✓ should display the album Button create y create Album on the screen
+
+ 7 passing (47.6s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\albums.detalles.e2e.js
+
+* Test Albums Detail
+
+   ✓ should navigate to details activity when "Detalles" button is clicked
+
+   ✓ should display the detail album title on the screen
+
+   ✓ should display the detail album performer on the screen
+
+   ✓ should display the detail album genre on the screen
+
+   ✓ should display the detail album date on the screen
+
+5 passing (7.3s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\albums.list.e2e.js
+
+* test albums list
+
+   ✓ should display the album title on the screen
+
+   ✓ should display the album performer on the screen
+
+   ✓ should display the button detalles on the screen
+
+   ✓ should display the thir album performer on the screen
+ 
+4 passing (12.2s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\app.e2e.js
+
+* title app
+
+   ✓ should display the app title on the screen
+
+   ✓ should display the app tab Albums on the screen
+
+   ✓ should display the app tab Artistas on the screen
+
+   ✓ should display the app tab Coleccionistas on the screen
+ 
+4 passing (28s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\artist.detalles.e2e.js
+
+* test detail Artist
+
+   ✓ should navigate to details activity when "Detalles" button is clicked
+
+   ✓ should display the detail Artist name on the screen
+
+   ✓ should display the cover of artist detail on the screen
+
+   ✓ should display the detail description artist on the screen
+
+   ✓ should display the detail artist albums on the screen
+ 
+5 passing (5.4s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\artista.list.e2e.js
+
+* tests Artist list
+
+   ✓ should display the Artista Name on the list screen
+
+   ✓ should display the artist name on the screen
+
+   ✓ should display the second artist name  on the screen
+
+   ✓ should display the button detalles of artista on the screen
+
+   ✓ should display the cover of artist on the screen
+
+ 5 passing (13s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\collector.detalles.e2e.js
+
+* test detail Collector
+
+   ✓ should navigate to details activity when "Detalles" button is clicked
+
+   ✓ should display the detail Collector name on the screen
+
+   ✓ should display the number of collector detail on the screen
+
+   ✓ should display the email of collector detail on the screen
+
+   ✓ should display the album of collector detail on the screen
+
+   ✓ should display the artis of collector detail on the screen
+
+ 6 passing (4.5s)
+
+------------------------------------------------------------------
+
+* » \test_e2e\specs\collector.list.e2e.js
+
+* tests Collector list
+
+   ✓ should display the Collector Name on the list screen
+
+   ✓ should display the second Collector Name on the list screen
+
+   ✓ should display the secund Collector Name on the list screen
+
+   ✓ should display the button detalles of collector on the screen
+
+ 4 passing (7.6s)
+
+Spec Files:      9 passed, 9 total (100% completed) in 00:04:05
+
 ## Pruebas Test Lab Rippers
 [Pruebas Ripper con Test Lab.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15441568/Pruebas.Ripper.con.Test.Lab.pdf)
 
