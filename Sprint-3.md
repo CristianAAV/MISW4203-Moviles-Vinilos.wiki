@@ -8,6 +8,8 @@
 # Estrategia de pruebas
 [Estrategia_de_pruebas_sprint_3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445243/Estrategia_de_pruebas_sprint_3.pdf)
 
+[Inventario de pruebas exploratorias.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445279/Inventario.de.pruebas.exploratorias.xlsx)
+
 # Prueba de perfilamiento
 [Prueba_de_desempeño.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445244/Prueba_de_desempeno.pdf)
 
