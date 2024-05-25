@@ -19,7 +19,8 @@ Las pruebas unitarias fueron desarrolladas con JUnit y Mockito
 | AlbumsRepositoryTest.kt    | testPostCommentsAlbums_shouldPassCorrectDataToService    | Exitoso  |
 | AlbumsRepositoryTest.kt    | testPostCreacionAlbums_shouldPassCorrectDataToService    | Exitoso  |
 
-
+## Pruebas Test Lab Rippers
+[Pruebas Ripper con Test Lab.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15441568/Pruebas.Ripper.con.Test.Lab.pdf)
 
 # Resultados de la ejecucion de pruebas de reconocimiento - Monkeys
 Para todas las pruebas generamos 1000 eventos, eso esta reflejado en el parametro "-v 1000", en ninguna de las 4 pruebas se evidenciaron errores o ANRs, los comandos udtilizados y los resultados se detallan a continuacion:
