@@ -6,7 +6,10 @@
 [acta-8-aplicaciones-moviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15441544/acta-8-aplicaciones-moviles.pdf)
 
 # Estrategia de pruebas
-[Estrategia de prueba.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15372855/Estrategia.de.prueba.pdf)
+[Estrategia_de_pruebas_sprint_3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445243/Estrategia_de_pruebas_sprint_3.pdf)
+
+# Prueba de perfilamiento
+[Prueba_de_desempeño.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445244/Prueba_de_desempeno.pdf)
 
 # Analisis de desempeño
 [Análisis de desempeño I3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445037/Analisis.de.desempeno.I3.pdf)
