@@ -6,7 +6,7 @@
 [acta-8-aplicaciones-moviles.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15441544/acta-8-aplicaciones-moviles.pdf)
 
 # Estrategia de pruebas
-[Estrategia_de_pruebas_sprint_3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445243/Estrategia_de_pruebas_sprint_3.pdf)
+[Estrategia de pruebas sprint 3.pdf](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445604/Estrategia.de.pruebas.sprint.3.pdf)
 
 [Inventario de pruebas exploratorias.xlsx](https://github.com/CristianAAV/MISW4203-Moviles-Vinilos/files/15445279/Inventario.de.pruebas.exploratorias.xlsx)
 
